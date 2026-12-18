@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 268" width="840" height="268">
+<rect width="840" height="268" rx="14" fill="#101e32"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#eff6ff" font-size="15">
+<path d="M40 32H370 M40 32V236" stroke="#8398b4"/>
+<text x="376" y="37">x →</text><text x="16" y="235">y ↓</text>
+<rect x="108" y="54" width="230" height="180" fill="#123940" stroke="#48e5ba" stroke-width="3"/>
+<path d="M133 144L178 79H268L313 144L268 209H178Z" fill="#a5b8cc"/>
+<circle cx="223" cy="144" r="38" fill="#123940" stroke="#798fa9" stroke-width="7"/>
+<rect x="133" y="79" width="180" height="130" fill="none" stroke="#ffce79" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M108 144H133M108 138V150M133 138V150" stroke="#fff"/>
+<text x="53" y="149">25 px</text>
+<g fill="#48e5ba"><circle cx="108" cy="54" r="5"/><circle cx="338" cy="234" r="5"/></g>
+<text x="86" y="24">(xmin, ymin)</text><text x="280" y="256">(xmax, ymax)</text>
+<text x="444" y="53" font-size="22" font-weight="bold">Bounding box coordinates</text>
+<text x="444" y="94" fill="#ffce79">Dashed · OpenCV bounding rectangle</text>
+<text x="444" y="122" fill="#48e5ba">Solid · XML annotation with padding</text>
+<g font-family="monospace" font-size="17"><text x="444" y="172">xmin = x − 25</text><text x="625" y="172">ymin = y − 25</text>
+<text x="444" y="207">xmax = x + w + 25</text><text x="625" y="207">ymax = y + h + 25</text></g>
+</g></svg>
